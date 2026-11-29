@@ -1,0 +1,1 @@
+INSERT INTO lobbies (id, display_name) VALUES (:id, :display_name)

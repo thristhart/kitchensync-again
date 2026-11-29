@@ -1,0 +1,8 @@
+{
+  "editor.formatOnSave": true,
+  "js/ts.tsdk.path": "./node_modules/typescript",
+  "js/ts.experimental.useTsgo": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports.ts": "always"
+  }
+}

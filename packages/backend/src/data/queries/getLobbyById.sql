@@ -1,0 +1,1 @@
+SELECT * FROM lobbies WHERE id = :id LIMIT 1

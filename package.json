@@ -1,0 +1,12 @@
+{
+  "name": "kitchensync",
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "oxfmt": "^0.80.0"
+  },
+  "dependencies": {
+    "typescript": "^7.1.0-beta"
+  }
+}

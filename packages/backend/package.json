@@ -1,0 +1,27 @@
+{
+  "name": "@kitchensync/backend",
+  "type": "module",
+  "scripts": {
+    "start": "reylo migrate deploy && node --disable-warning=ExperimentalWarning --import reylo/register src/main.ts",
+    "dev": "reylo migrate deploy && node --inspect --disable-warning=ExperimentalWarning --env-file-if-exists=.env --import reylo/register --watch src/main.ts --dev",
+    "typecheck": "tsc --noEmit --runExternalCode"
+  },
+  "imports": {
+    "#*": [
+      "./src/*"
+    ]
+  },
+  "dependencies": {
+    "@kitchensync/frontend": "file:../frontend",
+    "@koa/router": "^15.7.1",
+    "koa": "^3.3.0",
+    "koa-connect": "^2.1.1",
+    "koa-static": "^5.0.0",
+    "reylo": "^0.9.0"
+  },
+  "devDependencies": {
+    "@types/koa": "^3.0.3",
+    "@types/koa-static": "^4.0.4",
+    "@types/node": "^26.6.11"
+  }
+}
