@@ -1,7 +1,9 @@
 {
   "name": "@kitchensync/frontend",
   "type": "module",
-  "scripts": {},
+  "scripts": {
+    "build": "vite build"
+  },
   "exports": {
     ".": "./package.json",
     "./*": "./dist/*"
