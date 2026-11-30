@@ -43,11 +43,12 @@ webAuthnRouter.get("/register", authenticationMiddleware, async (ctx) => {
     throw 400;
   }
 
-  registrationOptions.user.id = new TextEncoder().encode(
-    new Uint8Array(randomBytes(16)).toBase64(),
-  ).buffer;
-  registrationOptions.user.name = userInfo.email;
-  registrationOptions.user.displayName = userInfo.email;
+  const user: Omit<PublicKeyCredentialCreationOptions["user"], "id"> & { id: string } = {
+    ...registrationOptions.user,
+    id: new Uint8Array(randomBytes(16)).toBase64(),
+    name: userInfo.email,
+    displayName: userInfo.email,
+  };
 
   const challengeBase64 = new Uint8Array(registrationOptions.challenge).toBase64();
   const challengeId = new Uint8Array(randomBytes(32)).toBase64();
@@ -55,6 +56,7 @@ webAuthnRouter.get("/register", authenticationMiddleware, async (ctx) => {
 
   ctx.body = {
     ...registrationOptions,
+    user,
     challenge: challengeBase64,
     challengeId,
   };
