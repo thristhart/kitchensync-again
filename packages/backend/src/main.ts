@@ -25,7 +25,7 @@ app.use(rootRouter.routes());
 if (process.argv.includes("--dev")) {
   await RegisterViteHandler(app);
 } else {
-  app.use(staticMiddleware(path.dirname(import.meta.resolve("@kitchensync/frontend/lobby.html"))));
+  app.use(staticMiddleware(path.dirname(import.meta.resolve("@kitchensync/frontend/index.html"))));
 }
 
 console.log("listening on", `http://localhost:3000`);
