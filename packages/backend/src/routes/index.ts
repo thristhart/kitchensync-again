@@ -23,7 +23,7 @@ rootRouter.get("/:id", async (ctx, next) => {
     return;
   }
 
-  return sendPackageFile(ctx, "@kitchensync/frontend/lobby.html", next);
+  return sendPackageFile(ctx, "@kitchensync/frontend/index.html", next);
 });
 
 rootRouter.get("/:id/data", async (ctx, next) => {});
