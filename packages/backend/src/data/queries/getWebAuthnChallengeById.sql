@@ -1,0 +1,1 @@
+SELECT * from webauthn_challenges where challenge_id=:id LIMIT 1

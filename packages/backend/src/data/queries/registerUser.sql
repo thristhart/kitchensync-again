@@ -1,0 +1,1 @@
+INSERT into users (email) VALUES (:email)

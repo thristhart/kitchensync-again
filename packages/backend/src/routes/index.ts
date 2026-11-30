@@ -1,11 +1,11 @@
 import { createLobby, getLobbyFromDatabaseById } from "#data/lobby.ts";
 import { sendPackageFile } from "#sendpackagefile.ts";
 import Router from "@koa/router";
-// import { apiRouter } from "./api";
+import { apiRouter } from "./api/index.ts";
 
 export const rootRouter = new Router();
 
-// rootRouter.use("/api", apiRouter.routes(), apiRouter.allowedMethods());
+rootRouter.use("/api", apiRouter.routes(), apiRouter.allowedMethods());
 
 rootRouter.get(["/create", "/"], async (ctx) => {
   const id = createLobby();

@@ -1,0 +1,1 @@
+DELETE FROM webauthn_challenges WHERE timestamp <= :expiration

@@ -1,0 +1,1 @@
+UPDATE public_key_credentials SET counter=:counter WHERE external_id=:external_id

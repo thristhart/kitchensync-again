@@ -1,0 +1,1 @@
+SELECT * from public_key_credentials where external_id=:external_id LIMIT 1

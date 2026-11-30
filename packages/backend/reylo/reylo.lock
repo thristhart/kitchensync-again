@@ -1,6 +1,8 @@
 # On a conflict, keep main's and run reylo migrate dev
 version: 1
-schema: 14474cb3
+schema: e54e71bc
 migrations:
   - name: init.sql
     checksum: 42afd293
+  - name: 20261130011113_add_external_id.sql
+    checksum: 9bab1aef

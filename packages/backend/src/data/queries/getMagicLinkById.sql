@@ -1,0 +1,1 @@
+SELECT email, secret_hash FROM magic_links WHERE id=:id LIMIT 1

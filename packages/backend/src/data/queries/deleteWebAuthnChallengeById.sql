@@ -1,0 +1,1 @@
+DELETE from webauthn_challenges where challenge_id=:id

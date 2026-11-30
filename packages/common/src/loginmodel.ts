@@ -11,19 +11,22 @@ export interface RefreshTokenResponse {
   success: boolean;
 }
 
-interface CredentialsOptionsUser
-  extends Omit<PublicKeyCredentialUserEntity, "id"> {
+interface CredentialsOptionsUser extends Omit<PublicKeyCredentialUserEntity, "id"> {
   id: string;
 }
-export interface RegisterCredentialsOptionsResponse
-  extends Omit<PublicKeyCredentialCreationOptions, "challenge" | "user"> {
+export interface RegisterCredentialsOptionsResponse extends Omit<
+  PublicKeyCredentialCreationOptions,
+  "challenge" | "user"
+> {
   challenge: string;
   user: CredentialsOptionsUser;
   challengeId: string;
 }
 
-export interface RequestCredentialsOptionsResponse
-  extends Omit<PublicKeyCredentialRequestOptions, "challenge"> {
+export interface RequestCredentialsOptionsResponse extends Omit<
+  PublicKeyCredentialRequestOptions,
+  "challenge"
+> {
   challenge: string;
   challengeId: string;
 }

@@ -62,6 +62,7 @@ CREATE TABLE public_key_credentials (
     public_key TEXT NOT NULL,
     counter INTEGER NOT NULL,
     user_id INTEGER NOT NULL,
+    external_id TEXT NOT NULL,
     FOREIGN KEY (user_id)
         REFERENCES users(id)
         ON UPDATE CASCADE

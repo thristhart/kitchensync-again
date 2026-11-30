@@ -1,0 +1,1 @@
+SELECT email, session_secret_hash FROM magic_links WHERE id=:id AND validated=1 LIMIT 1

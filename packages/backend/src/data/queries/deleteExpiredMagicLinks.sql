@@ -1,0 +1,1 @@
+DELETE FROM magic_links WHERE timestamp <= :expiration

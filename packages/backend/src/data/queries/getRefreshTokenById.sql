@@ -1,0 +1,1 @@
+SELECT user_id, refresh_token_secret_hash FROM tokens WHERE refresh_token_id=:id LIMIT 1

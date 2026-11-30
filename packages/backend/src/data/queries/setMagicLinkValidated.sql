@@ -1,0 +1,1 @@
+UPDATE magic_links SET timestamp=:timestamp, validated=:validated WHERE id=:id

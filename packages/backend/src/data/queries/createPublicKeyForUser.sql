@@ -1,0 +1,1 @@
+INSERT INTO public_key_credentials (user_id, counter, public_key, external_id) VALUES (:user_id, :counter, :public_key, :external_id)
